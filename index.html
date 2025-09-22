@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Positioning Practice</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+        }
+        
+        .container {
+            border: 2px solid #333;
+            margin: 20px;
+            padding: 20px;
+            min-height: 300px;
+        }
+        
+        .box {
+            width: 80px;
+            height: 80px;
+            border: 2px solid #007bff;
+            background-color: rgba(0, 123, 255, 0.3);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            color: #007bff;
+        }
+
+        .task-1 {
+            
+        }
+        
+        .task-2 {
+
+        }
+
+        .task-3 {
+
+        }
+
+        .back {
+
+        }
+
+        .middle {
+
+        }
+
+        .front {
+
+        }
+
+        .task {
+            margin: 20px 0;
+            padding: 15px;
+            border-left: 4px solid #007bff;
+            background-color: #f8f9fa;
+        }
+    </style>
+</head>
+<body>
+    <h1>CSS Positioning Practice</h1>
+    
+
+    
+    <div class="task">
+        <h3>Task 1: Relative Positioning</h3>
+        <p>Move the blue box 20px down and 30px to the right from its original position.</p>
+        <div class="container">
+            <div class="box task-1">Box 1</div>
+        </div>
+        <div class="solution" style="display: none;">
+            <p><strong>Solution:</strong></p>
+            
+        </div>
+        
+    </div>
+    
+    <div class="task">
+        <h3>Task 2: Absolute Positioning</h3>
+        <p>Position the blue box in the top-right corner of the container.</p>
+        <div class="container">
+            <div class="box task-2">Box 2</div>
+        </div>
+        
+       
+    </div>
+    
+    <div class="task">
+        <h3>Task 3: Fixed Positioning</h3>
+        <p>Create a fixed button that stays in the bottom-right corner of the viewport.</p>
+        <div class="container">
+            <div class="box task-3">Box 3</div>
+        </div>
+        <p>Scroll down to see the fixed button stay in place!</p>
+        <div style="height: 500px; background: linear-gradient(to bottom, #f8f9fa, #e9ecef);">
+            <p>Scroll content...</p>
+        </div>
+    </div>
+    
+    <div class="task">
+        <h3>Task 4: Z-Index Challenge</h3>
+        <p>Create three overlapping boxes with different z-index values.</p>
+        <div class="container">
+            <div class="box back" >Back</div>
+            <div class="box middle" >Middle</div>
+            <div class="box front" >Front</div>
+        </div>
+    </div>
+
+    
+</body>
+</html>
